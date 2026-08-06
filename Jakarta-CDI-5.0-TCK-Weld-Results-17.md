@@ -3,7 +3,7 @@
 ## Compatibility Certification Information
 
 - [x] Organization Name ("Organization") and, if applicable, URL:<br/>
-  IBM, https://www.ibm.com/
+  Red Hat, https://www.redhat.com
 - [x] Product Name, Version and download URL (if applicable):<br/>
   Weld 7.0.0.CR1, https://weld.cdi-spec.org/download/
 - [x] Specification Name, Version and download URL:<br/>
