@@ -10,7 +10,7 @@
   Jakarta Contexts Dependency Injection 5.0
 - [x] TCK Version, digital SHA-256 fingerprint and download URL:<br/>
   https://download.eclipse.org/jakartaee/cdi/5.0/cdi-tck-5.0.0-dist.zip,<br/>
-  7d5834208c8fd9127cb6d76c62d36c7640233eb0ea17f277c96519a7ab07afe1
+  fe84c7ffc4634c25d8e8b2ea72a33098f22d6da1fbfa7c01a305742b1e2a40b4
 - [x] Public URL of TCK Results Summary:<br/>
   https://github.com/weld/core/wiki/Jakarta-CDI-5.0-TCK-Weld-Results-17
 - [x] Any Additional Specification Certification Requirements:<br/>
@@ -18,7 +18,7 @@
 - [x] Java runtime used to run the implementation:<br/>
   openjdk version "17.0.20" 2026-07-21
 - [x] Summary of the information for the certification environment, operating system, cloud, ...:<br/>
-  Linux li-3d92a34c-2f30-11b2-a85c-f943c703c4e3.ibm.com 7.1.5-201.fc44.x86_64 #1 SMP PREEMPT_DYNAMIC Tue Jul 28 14:16:30 UTC 2026 x86_64 GNU/Linux
+  Linux li-3d92a34c-2f30-11b2-a85c-f943c703c4e3.ibm.com 7.1.10-200.fc44.x86_64 #1 SMP PREEMPT_DYNAMIC Sun Aug 23 16:15:11 UTC 2026 x86_64 GNU/Linux
 - [x] By checking this box I acknowledge that the Organization I represent accepts the terms of the [EFTL](https://www.eclipse.org/legal/tck.php).
 - [x] By checking this box I attest that all TCK requirements have been met, including any compatibility rules.
 
@@ -33,8 +33,8 @@ Check mode: src [throws normalized]
 Constant checking: on
 /home/manovotn/GitRepo/core/sigtest/target/cdi-sig-report.txt: 0 failures in /home/manovotn/GitRepo/core/sigtest/target/cdi-api.sigfile
 BUILD SUCCESS
-Total time:  3.546 s
-Finished at: 2026-08-03T18:45:48+02:00
+Total time:  3.592 s
+Finished at: 2026-08-31T15:20:36+02:00
 ```
 
 ## Lang Model TCK
@@ -43,10 +43,10 @@ Scanning for projects...
 Building CDI Lite Language Model TCK 7.0.0.CR1
  T E S T S
 Running org.jboss.weld.lang.model.tck.LangModelTckTest
-Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.369 s -- in org.jboss.weld.lang.model.tck.LangModelTckTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.362 s -- in org.jboss.weld.lang.model.tck.LangModelTckTest
 BUILD SUCCESS
-Total time:  11.777 s
-Finished at: 2026-08-03T18:46:01+02:00
+Total time:  11.959 s
+Finished at: 2026-08-31T15:20:49+02:00
 ```
 
 ## SE TCK
@@ -55,10 +55,10 @@ Scanning for projects...
 Building CDI TCK runner for Weld (WildFly) 7.0.0.CR1
  T E S T S
 Running TestSuite
-Tests run: 36, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 29.49 s -- in TestSuite
+Tests run: 36, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 29.91 s -- in TestSuite
 BUILD SUCCESS
-Total time:  34.613 s
-Finished at: 2026-08-03T18:46:37+02:00
+Total time:  35.049 s
+Finished at: 2026-08-31T15:21:25+02:00
 ```
 
 ## Core TCK
@@ -67,8 +67,8 @@ Scanning for projects...
 Building CDI TCK runner for Weld (WildFly) 7.0.0.CR1
  T E S T S
 Running TestSuite
-Tests run: 1518, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 354.4 s -- in TestSuite
+Tests run: 1518, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 576.3 s -- in TestSuite
 BUILD SUCCESS
-Total time:  05:59 min
-Finished at: 2026-08-03T18:52:38+02:00
+Total time:  09:42 min
+Finished at: 2026-08-31T15:31:08+02:00
 ```
